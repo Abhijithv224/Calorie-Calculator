@@ -1,0 +1,2 @@
+The Calorie Calculator is a Java program that helps users estimate their daily calorie requirements based on personal details like age, weight, height, gender, and activity level. It calculates the Basal Metabolic Rate (BMR) using the Mifflin-St Jeor equation and adjusts
+it according to the user’s activity level to provide an estimate of the total daily calories needed to maintain their current weight.
